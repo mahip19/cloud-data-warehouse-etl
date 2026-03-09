@@ -1,0 +1,201 @@
+VisitID,Restaurant,ServerEmpID,ServerName,StartDateHired,EndDateHired,HourlyRate,ServerBirthDate,ServerTIN,VisitDate,VisitTime,MealType,PartySize,Genders,WaitTime,CustomerName,CustomerPhone,CustomerEmail,LoyaltyMember,FoodBill,TipAmount,DiscountApplied,PaymentMethod,orderedAlcohol,AlcoholBill
+1,Patty Palace,1843,"Walker, Mia",24-10-2022,,15.25,07-03-1965,700-18-1686,27-10-2023,07:08,Breakfast,3,uff,1,,,,FALSE,24.2,0.15,0,Mobile Payment,no,0
+2,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,26-01-2019,17:08,Take-Out,1,f,0,,,,FALSE,18.34,0,0,Credit Card,no,0
+3,Big Bite Burgers,1589,"Green, David",09-04-2022,,16.5,7/13/1987,544-47-7241,14-06-2023,19:37,Dinner,1,m,2,,,,FALSE,21.8,0.15,0,Mobile Payment,yes,10.3125
+4,Bite & Bun,2688,"Allen, Zoe K.",17-04-2023,,14,,770-57-6232,23-11-2023,08:59,Take-Out,5,umfuf,1,Merritt Atkinson,(618) 437-7815,ultricies.sem@hotmail.ca,TRUE,101.19,0,0.1,Cash,no,0
+5,Bite & Bun,2672,"Harris, Victoria",02-11-2021,31-03-2023,12.75,9/20/1995,751-68-1226,16-11-2022,16:38,Take-Out,1,u,0,,,,FALSE,17.91,0,0,Credit Card,no,0
+6,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,13-02-2019,15:17,Take-Out,4,muum,0,Yeo Sanchez,(468) 860-0535,posuere.enim.nisl@protonmail.net,TRUE,77.24,0,0.1,Cash,no,0
+7,Stacked & Sizzled,2221,"Wilson, James",17-02-2023,08-04-2023,10.25,12/22/1977,,28-03-2023,07:08,Breakfast,1,m,1,,,,FALSE,5.13,0.25,0,Cash,no,0
+8,Stacked & Sizzled,2731,"Brown, Olivia",21-10-2019,07-07-2023,19,,,08-12-2021,15:51,Lunch,2,um,0,Norman Bishop,(888) 676-9746,semper.rutrum@google.org,TRUE,20.81,0.25,0.15,Credit Card,no,0
+9,Burger Haven,1916,"Hall, Lucas",22-04-2024,17-05-2024,10.25,10-08-2003,791-43-3722,28-04-2024,11:46,Breakfast,4,ufmf,1,,,,FALSE,37.7,0.18,0,Credit Card,no,0
+10,Stacked & Sizzled,2912,"Johnson, Michael",27-01-2018,,26.5,01-11-1997,518-90-3806,08-04-2023,10:56,Breakfast,2,mu,0,Ross Hawkins,(745) 258-2759,commodo.hendrerit@protonmail.ca,TRUE,20.03,0.15,0.15,Mobile Payment,no,0
+11,Grill & Thrill,1886,"Carter, Grace",03-07-2022,16-07-2022,10.25,4/28/1984,596-20-2242,09-07-2022,11:57,Lunch,2,fu,10,,,,FALSE,16.08,0.15,0,Credit Card,no,0
+12,Grill & Thrill,1886,"Carter, Grace",03-07-2022,16-07-2022,10.25,4/28/1984,596-20-2242,10-07-2022,10:51,Breakfast,1,m,0,,,,FALSE,6.23,0.18,0,Credit Card,no,0
+13,Burger Haven,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,20-07-2022,20:17,Dinner,3,mmf,0,Abbot Goodwin,(229) 623-3976,sed.et@yahoo.org,TRUE,62.64,0.15,0.1,Mobile Payment,yes,30.9375
+14,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,28-05-2023,09:58,Breakfast,1,f,1,,,,FALSE,8.56,0.22,0,Credit Card,no,0
+15,The Burger Joint,2405,"Baker, Benjamin",04-07-2018,,26.5,07-02-1984,917-69-3373,29-01-2021,13:34,Lunch,2,mu,0,Chancellor Sanchez,(250) 614-4577,amet@aol.org,TRUE,51.28,0.18,0.1,Cash,no,0
+16,Patty Palace,2018,"Adams, Chloe",02-01-2018,09-02-2021,17.75,08-11-1972,248-68-7459,01-02-2021,08:45,Take-Out,3,mmf,1,Imogene Ayala,(869) 714-5425,tristique@icloud.org,TRUE,67.56,0,0.1,Cash,no,0
+17,Big Bite Burgers,1499,"Hernandez, Charlotte",27-09-2019,26-01-2020,10.25,02-05-1961,293-37-3959,04-01-2020,16:26,Dinner,2,mu,0,Giacomo Henson,(472) 275-2645,mollis.duis@hotmail.com,TRUE,47.77,0.18,0.1,Mobile Payment,no,0
+18,Stacked & Sizzled,1968,"Rodriguez, Mason",06-03-2020,,21.5,10/22/1994,236-64-8714,21-06-2023,20:14,Dinner,1,f,0,,,,FALSE,23.01,0.15,0,Cash,yes,10.3125
+19,Grill & Thrill,2980,"Wright, Matthew",13-05-2024,,11.5,3/28/2002,458-88-2635,23-06-2024,13:15,Take-Out,1,f,0,,,,FALSE,23.52,0,0,Mobile Payment,no,0
+20,Burger Haven,2114,"King, Noah",02-11-2020,,20.25,05-07-1984,237-74-6327,18-02-2024,09:09,Breakfast,2,mm,1,,,,FALSE,13.19,0.3,0,Credit Card,no,0
+21,Grill & Thrill,1373,"Roberts, Scarlett",14-03-2023,18-01-2024,11.5,8/22/2003,498-69-1346,02-08-2023,15:57,Lunch,1,f,0,,,,FALSE,10.4,0.25,0,Cash,no,0
+22,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,17-10-2023,20:19,Dinner,2,fm,0,Geraldine Wallace,(655) 473-7865,lacinia.mattis@protonmail.ca,TRUE,43.23,0.15,0.1,Mobile Payment,yes,20.625
+23,Patty Palace,1961,"Clark, Abigail",10-09-2021,19-09-2023,15.25,1/23/2002,951-69-4963,24-09-2021,20:22,Dinner,2,uu,0,,,,FALSE,40.19,0.25,0,Mobile Payment,yes,20.625
+24,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,13-12-2024,07:12,Breakfast,2,um,1,,,,FALSE,24.21,0.15,0,Credit Card,no,0
+25,Bite & Bun,1585,"Young, Jackson",24-12-2023,06-06-2024,10.25,09-02-1973,302-59-9325,13-04-2024,11:34,Lunch,4,fmmu,9,,,,FALSE,64.98,0.15,0,Cash,no,0
+26,Big Bite Burgers,2109,"White, Amelia K.",21-08-2023,20-12-2023,10.25,02-02-1965,873-90-9629,16-11-2023,11:44,Breakfast,3,ufm,1,,,,FALSE,15.26,0.25,0,Mobile Payment,no,0
+27,The Burger Joint,2405,"Baker, Benjamin",04-07-2018,,26.5,07-02-1984,917-69-3373,20-09-2018,14:47,Lunch,4,fmfm,0,Carlos Briggs,(318) 679-7655,lectus@outlook.org,TRUE,43.84,0.2,0.1,Cash,no,0
+28,Bite & Bun,1024,"Hall, Noah",03-11-2021,,17.75,9/27/1992,189-47-6053,13-03-2024,11:19,Breakfast,1,m,1,Macey Berger,(145) 364-6735,orci.donec@outlook.net,TRUE,5.93,0.2,0.1,Credit Card,no,0
+29,Bite & Bun,1024,"Hall, Noah",03-11-2021,,17.75,9/27/1992,189-47-6053,26-08-2024,12:12,Lunch,1,f,11,Hilel Rocha,(494) 448-9414,cras.convallis@outlook.net,TRUE,16.14,0.25,0.1,Cash,no,0
+30,Patty Palace,2833,"Nelson, Harper",21-07-2018,22-09-2019,12.75,01-11-1970,361-26-2959,13-12-2018,18:21,Take-Out,2,nf,1,Lara Strong,(963) 614-6363,nibh.quisque@web.net,TRUE,37.93,0,0.1,Mobile Payment,no,0
+31,Patty Palace,1843,"Walker, Mia",24-10-2022,,15.25,07-03-1965,700-18-1686,25-11-2022,07:54,Breakfast,1,f,1,,,,FALSE,7.98,0.18,0,Cash,no,0
+32,Stacked & Sizzled,2731,"Brown, Olivia",21-10-2019,07-07-2023,19,,,07-11-2021,16:29,Dinner,1,m,0,Kelly Wood,(570) 636-1222,vel@hotmail.org,TRUE,20.74,0.2,0.1,Mobile Payment,yes,10.3125
+33,The Burger Joint,2405,"Baker, Benjamin",04-07-2018,,26.5,07-02-1984,917-69-3373,17-09-2023,14:45,Lunch,2,mf,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,19.18,0.18,0.1,Cash,no,0
+34,Patty Palace,2018,"Adams, Chloe",02-01-2018,09-02-2021,17.75,08-11-1972,248-68-7459,25-11-2018,13:16,Lunch,4,mfmf,0,,,,FALSE,71.22,0.15,0,Credit Card,no,0
+35,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,13-07-2023,20:27,Dinner,6,ummffm,0,,,,FALSE,123.47,0.2,0,Mobile Payment,no,0
+36,Patty Palace,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,25-07-2022,05:25,Breakfast,2,fu,0,,,,FALSE,13.73,0.15,0,Credit Card,no,0
+37,The Burger Joint,3333,"Lewis, Ethan",03-09-2018,09-01-2019,10.25,06-02-2007,,03-11-2018,06:28,Breakfast,2,mm,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,16.05,0.25,0.1,Credit Card,no,0
+38,Burger Haven,2522,"Jackson, Oliver",05-08-2018,30-08-2018,10.25,03-09-1973,820-52-8087,14-08-2018,23:15,Take-Out,1,f,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,15.94,0,0.1,Mobile Payment,no,0
+39,Big Bite Burgers,1939,"Scott, Olivia",11-07-2019,08-09-2022,17.75,02-01-1983,287-41-7975,26-02-2020,08:26,Breakfast,4,mnmm,1,,,,FALSE,35.51,0.18,0,Cash,no,0
+40,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,16-05-2024,07:36,Take-Out,2,uf,1,,,,FALSE,49.5,0,0,Credit Card,no,0
+41,Patty Palace,1236,"Baker, Samuel",10-04-2024,08-08-2024,10.25,10/22/1972,902-11-4766,23-07-2024,15:22,Lunch,3,mmm,0,,,,FALSE,37.26,0.15,0,Mobile Payment,no,0
+42,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,19-07-2024,18:22,Dinner,4,mmfn,10,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,77.3,0.2,0.15,Mobile Payment,yes,41.25
+43,Burger Haven,1916,"Hall, Lucas",22-04-2024,17-05-2024,10.25,10-08-2003,791-43-3722,27-04-2024,18:07,Dinner,2,uf,7,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,35.91,0.15,0.15,Cash,yes,20.625
+44,Big Bite Burgers,1658,"Smith, Emily",14-01-2020,,21.5,5/27/2004,881-56-2018,10-08-2024,14:35,Take-Out,3,muu,0,,,,FALSE,64.24,0,0,Cash,no,0
+45,Burger Haven,2522,"Jackson, Oliver",05-08-2018,30-08-2018,10.25,03-09-1973,820-52-8087,10-08-2018,06:43,Breakfast,1,f,0,,,,FALSE,9.57,0.15,0,Mobile Payment,no,0
+46,Grill & Thrill,3048,"Nelson, Isabella",16-05-2019,,24,,605-84-2363,27-09-2023,23:52,Take-Out,5,fmmuu,0,,,,FALSE,92.68,0,0,Credit Card,no,0
+47,The Burger Joint,3333,"Lewis, Ethan",03-09-2018,09-01-2019,10.25,06-02-2007,,29-10-2018,20:17,Dinner,4,fmfu,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,77.19,0.15,0.1,Cash,yes,41.25
+48,Bite & Bun,1921,"Walker, Grace",07-03-2020,,21.5,01-05-1996,672-38-8835,20-08-2023,13:45,Lunch,2,mf,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,29.17,0.18,0.15,Cash,no,0
+49,The Burger Joint,2405,"Baker, Benjamin",04-07-2018,,26.5,07-02-1984,917-69-3373,17-04-2021,17:43,Take-Out,1,m,0,,,,FALSE,17.89,0,0,Cash,no,0
+50,Bite & Bun,1585,"Young, Jackson",24-12-2023,06-06-2024,10.25,09-02-1973,302-59-9325,18-01-2024,20:14,Dinner,4,fmff,0,,,,FALSE,77.97,0.15,0,Mobile Payment,yes,41.25
+51,Big Bite Burgers,1905,"Young, Jackson",05-04-2021,08-04-2023,15.25,11/16/1993,,11-10-2021,,Lunch,1,m,0,,,,FALSE,17.68,0.15,0,Credit Card,yes,10.3125
+52,The Burger Joint,3154,"Taylor, Ava",14-05-2021,,19,12/21/1964,,19-07-2023,05:39,Breakfast,1,u,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,10.68,0.2,0.1,Mobile Payment,no,0
+53,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,17-11-2022,17:55,Dinner,2,mf,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,46.8,0.2,0.1,Mobile Payment,no,0
+54,Grill & Thrill,2193,"King, Lily",12-03-2021,31-12-2022,14,11/21/1994,581-14-8052,20-12-2021,11:58,Lunch,4,mfmu,6,,,,FALSE,51.72,0.22,0,Cash,no,0
+55,The Burger Joint,2405,"Baker, Benjamin",04-07-2018,,26.5,07-02-1984,917-69-3373,15-11-2023,19:26,Dinner,1,u,13,,,,FALSE,23.69,0.2,0,Credit Card,yes,10.3125
+56,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,11-09-2023,16:17,Dinner,2,fm,0,,,,FALSE,44.94,0.25,0,Cash,yes,20.625
+57,Grill & Thrill,2980,"Wright, Matthew",13-05-2024,,11.5,3/28/2002,458-88-2635,01-07-2024,05:55,Breakfast,4,mnfu,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,43.49,0.15,0.1,Credit Card,no,0
+58,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,16-01-2021,16:49,Take-Out,5,mfmmm,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,103.44,0,0.1,Credit Card,no,0
+59,Stacked & Sizzled,2835,"Perez, Jacob",15-11-2019,20-10-2023,19,12/28/1961,149-52-9500,11-03-2022,21:22,Take-Out,1,f,0,,,,FALSE,17.8,0,0,Credit Card,no,0
+60,Big Bite Burgers,1881,"Gonzalez, Mia",07-12-2018,04-03-2022,17.75,10-10-1974,666-52-2878,06-09-2019,,Breakfast,2,nm,0,,,,FALSE,16.13,0.22,0,Credit Card,no,0
+61,Grill & Thrill,3048,"Nelson, Isabella",16-05-2019,,24,,605-84-2363,15-06-2019,12:35,Lunch,3,umm,3,,,,FALSE,34.54,0.2,0,Mobile Payment,no,0
+62,Stacked & Sizzled,2599,"Carter, Lucas",22-01-2021,13-08-2023,16.5,8/25/1992,202-42-1725,29-01-2021,16:21,Dinner,2,ff,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,37.8,0.2,0.1,Cash,yes,20.625
+63,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,28-03-2019,14:11,Lunch,1,m,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,14.44,0.22,0.15,Cash,yes,10.3125
+64,Big Bite Burgers,1905,"Young, Jackson",05-04-2021,08-04-2023,15.25,11/16/1993,,06-10-2021,09:45,Breakfast,2,mm,1,,,,FALSE,21.19,0.18,0,Cash,no,0
+65,Grill & Thrill,2190,"Martinez, Elijah",01-01-2022,23-09-2022,11.5,4/25/1983,548-64-3849,06-02-2022,11:11,Lunch,5,fmmff,11,,,,FALSE,42.04,0.22,0,Mobile Payment,no,0
+66,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,17-12-2022,18:07,Dinner,2,um,4,,,,FALSE,50.65,0.2,0,Cash,yes,20.625
+67,Bite & Bun,1921,"Walker, Grace",07-03-2020,,21.5,01-05-1996,672-38-8835,24-07-2022,05:37,Take-Out,1,f,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,24.28,0,0.1,Cash,no,0
+68,Big Bite Burgers,1939,"Scott, Olivia",11-07-2019,08-09-2022,17.75,02-01-1983,287-41-7975,19-04-2022,22:43,Take-Out,2,mf,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,43.68,0,0.1,Cash,no,0
+69,Burger Haven,3311,"Hernandez, Charlotte",03-10-2022,,15.25,01-01-1996,827-14-5685,16-01-2023,20:43,Dinner,4,ffff,0,,,,FALSE,79.06,0.15,0,Credit Card,no,0
+70,The Burger Joint,3333,"Lewis, Ethan",03-09-2018,09-01-2019,10.25,06-02-2007,,08-10-2018,19:28,Dinner,6,mumfff,9,,,,FALSE,133.19,0.15,0,Mobile Payment,no,0
+71,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,19-01-2023,14:12,Lunch,2,ff,0,,,,FALSE,36.34,0.18,0,Cash,no,0
+72,Burger Haven,3311,"Hernandez, Charlotte",03-10-2022,,15.25,01-01-1996,827-14-5685,22-01-2023,11:03,Lunch,2,nf,11,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,31.23,0.22,0.1,Credit Card,no,0
+73,Big Bite Burgers,1589,"Green, David",09-04-2022,,16.5,7/13/1987,544-47-7241,26-12-2023,12:56,Lunch,2,ff,4,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,36.7,0.15,0.1,Credit Card,no,0
+74,Burger Haven,2522,"Jackson, Oliver",05-08-2018,30-08-2018,10.25,03-09-1973,820-52-8087,14-08-2018,12:28,Lunch,1,n,6,,,,FALSE,13.93,0.18,0,Cash,yes,10.3125
+75,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,11-11-2024,10:17,Breakfast,5,mumfm,0,,,,FALSE,53.96,0.15,0,Mobile Payment,no,0
+76,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,22-05-2019,19:18,Dinner,2,uf,7,,,,FALSE,43.89,0.15,0,Cash,yes,20.625
+77,Bite & Bun,1585,"Young, Jackson",24-12-2023,06-06-2024,10.25,09-02-1973,302-59-9325,10-03-2024,11:53,Take-Out,2,fm,1,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,44.71,0,0.15,Cash,no,0
+78,Patty Palace,1576,"Davis, Christopher",22-05-2023,,11.7,11-03-1982,196-94-5407,31-10-2023,21:25,Take-Out,3,fff,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,65.09,0,0.1,Credit Card,no,0
+79,Stacked & Sizzled,2731,"Brown, Olivia",21-10-2019,07-07-2023,19,,,03-04-2021,19:43,Dinner,3,ffm,5,,,,FALSE,52.25,0.3,0,Cash,yes,30.9375
+80,Patty Palace,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,30-07-2022,11:03,Breakfast,4,fmff,1,,,,FALSE,26.11,0.2,0,Cash,no,0
+81,The Burger Joint,3333,"Lewis, Ethan",03-09-2018,09-01-2019,10.25,06-02-2007,,08-09-2018,13:55,Take-Out,3,umn,0,,,,FALSE,58.79,0,0,Cash,no,0
+82,Burger Haven,2522,"Jackson, Oliver",05-08-2018,30-08-2018,10.25,03-09-1973,820-52-8087,16-08-2018,16:08,Dinner,2,mf,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,41.75,0.18,0.1,Credit Card,no,0
+83,Grill & Thrill,2980,"Wright, Matthew",13-05-2024,,11.5,3/28/2002,458-88-2635,14-08-2024,05:34,Take-Out,1,m,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,17.16,0,0.1,Mobile Payment,no,0
+84,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,10-04-2024,13:03,Lunch,2,nf,0,,,,FALSE,17.68,0.15,0,Credit Card,no,0
+85,Stacked & Sizzled,1968,"Rodriguez, Mason",06-03-2020,,21.5,10/22/1994,236-64-8714,20-08-2021,19:07,Take-Out,2,mu,1,,,,FALSE,30,0,0,Mobile Payment,no,0
+86,Bite & Bun,1585,"Young, Jackson",24-12-2023,06-06-2024,10.25,09-02-1973,302-59-9325,24-01-2024,11:16,Lunch,1,f,9,,,,FALSE,15.09,0.2,0,Mobile Payment,yes,10.3125
+87,Stacked & Sizzled,2731,"Brown, Olivia",21-10-2019,07-07-2023,19,,,01-01-2022,13:19,Take-Out,1,m,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,16.23,0,0.1,Cash,no,0
+88,Stacked & Sizzled,2731,"Brown, Olivia",21-10-2019,07-07-2023,19,,,16-02-2020,23:01,Take-Out,1,m,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,15.88,0,0.1,Mobile Payment,no,0
+89,Patty Palace,1843,"Walker, Mia",24-10-2022,,15.25,07-03-1965,700-18-1686,19-04-2024,19:40,Dinner,1,f,11,,,,FALSE,24.48,0.2,0,Cash,yes,10.3125
+90,Patty Palace,1576,"Davis, Christopher",22-05-2023,,11.7,11-03-1982,196-94-5407,11-07-2023,06:39,Take-Out,2,mm,0,,,,FALSE,33.94,0,0,Cash,no,0
+91,Big Bite Burgers,1589,"Green, David",09-04-2022,,16.5,7/13/1987,544-47-7241,07-04-2024,19:07,Dinner,1,m,8,,,,FALSE,18.14,0.18,0,Cash,yes,10.3125
+92,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,18-05-2023,,Breakfast,1,m,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,6.78,0.15,0.1,Mobile Payment,no,0
+93,Grill & Thrill,1886,"Carter, Grace",03-07-2022,16-07-2022,10.25,4/28/1984,596-20-2242,07-07-2022,,Lunch,3,mmm,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,48.59,0.18,0.15,Cash,no,0
+94,Big Bite Burgers,1905,"Young, Jackson",05-04-2021,08-04-2023,15.25,11/16/1993,,18-05-2022,09:41,Take-Out,2,mu,1,,,,FALSE,41.73,0,0,Credit Card,no,0
+95,Patty Palace,2018,"Adams, Chloe",02-01-2018,09-02-2021,17.75,08-11-1972,248-68-7459,06-07-2020,13:55,Take-Out,1,f,0,,,,FALSE,15.59,0,0,Credit Card,no,0
+96,Patty Palace,1961,"Clark, Abigail",10-09-2021,19-09-2023,15.25,1/23/2002,951-69-4963,15-08-2022,06:55,Breakfast,2,ff,0,,,,FALSE,13.97,0.15,0,Mobile Payment,no,0
+97,Patty Palace,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,08-07-2022,06:08,Take-Out,2,mm,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,40.41,0,0.1,Mobile Payment,no,0
+98,Bite & Bun,1585,"Young, Jackson",24-12-2023,06-06-2024,10.25,09-02-1973,302-59-9325,16-03-2024,11:41,Lunch,3,ffm,2,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,39.75,0.3,0.15,Credit Card,no,0
+99,Burger Haven,1916,"Hall, Lucas",22-04-2024,17-05-2024,10.25,10-08-2003,791-43-3722,03-05-2024,19:45,Dinner,1,m,9,,,,FALSE,22.62,0.18,0,Credit Card,yes,10.3125
+100,Grill & Thrill,1452,"Allen, Amelia",13-09-2022,28-12-2022,10.25,9/16/1992,908-15-8489,05-12-2022,18:10,Take-Out,1,m,1,,,,FALSE,18.98,0,0,Credit Card,no,0
+101,Bite & Bun,1585,"Young, Jackson",24-12-2023,06-06-2024,10.25,09-02-1973,302-59-9325,08-02-2024,09:16,Breakfast,3,fff,1,,,,FALSE,15.61,0.2,0,Credit Card,no,0
+102,The Burger Joint,3154,"Taylor, Ava",14-05-2021,,19,12/21/1964,,23-06-2021,14:06,Lunch,2,mm,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,18.09,0.15,0.15,Cash,no,0
+103,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,18-07-2021,17:36,Dinner,2,fm,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,45.01,0.18,0.1,Credit Card,yes,20.625
+104,Patty Palace,1236,"Baker, Samuel",10-04-2024,08-08-2024,10.25,10/22/1972,902-11-4766,22-06-2024,20:53,Dinner,3,mnm,0,,,,FALSE,69.97,0.25,0,Cash,yes,30.9375
+105,Burger Haven,2114,"King, Noah",02-11-2020,,20.25,05-07-1984,237-74-6327,01-03-2021,19:14,Dinner,3,mmf,8,,,,FALSE,49.98,0.2,0,Cash,yes,30.9375
+106,Bite & Bun,1328,"Lopez, Isabella",26-02-2024,21-03-2024,10.25,2/24/1979,320-44-7104,08-03-2024,10:38,Breakfast,2,uf,0,,,,FALSE,20.42,0.2,0,Cash,no,0
+107,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,24-02-2020,13:48,Lunch,2,ff,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,27.8,0.18,0.1,Mobile Payment,no,0
+108,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,15-07-2024,10:02,Take-Out,5,mmfun,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,73.5,0,0.15,Cash,no,0
+109,Patty Palace,1961,"Clark, Abigail",10-09-2021,19-09-2023,15.25,1/23/2002,951-69-4963,28-12-2022,18:45,Dinner,2,fm,4,,,,FALSE,38.18,0.15,0,Mobile Payment,yes,20.625
+110,Stacked & Sizzled,2731,"Brown, Olivia",21-10-2019,07-07-2023,19,,,14-11-2020,21:35,Take-Out,1,m,0,,,,FALSE,16.49,0,0,Cash,no,0
+111,Big Bite Burgers,1589,"Green, David",09-04-2022,,16.5,7/13/1987,544-47-7241,04-12-2024,19:22,Dinner,1,f,12,,,,FALSE,24.21,0.18,0,Cash,yes,10.3125
+112,Big Bite Burgers,2739,"Robinson, Ava",15-02-2024,15-08-2024,11.5,02-11-1981,669-69-5055,12-05-2024,11:46,Breakfast,1,f,1,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,7.47,0.18,0.1,Mobile Payment,no,0
+113,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,13-07-2021,09:47,Take-Out,2,mf,1,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,36.64,0,0.15,Cash,no,0
+114,Stacked & Sizzled,2218,"Young, Ethan",17-07-2023,,12.75,11-08-1997,369-37-1465,30-06-2024,16:59,Dinner,1,m,0,,,,FALSE,24.31,0.2,0,Credit Card,yes,10.3125
+115,The Burger Joint,2415,"Clark, Sophia",28-06-2019,11-12-2023,21.5,10-01-1966,449-33-2648,09-06-2020,18:59,Dinner,2,ff,5,,,,FALSE,40.71,0.2,0,Credit Card,yes,20.625
+116,Patty Palace,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,13-06-2022,20:07,Dinner,2,mm,0,,,,FALSE,39.95,0.15,0,Credit Card,yes,20.625
+117,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,19-02-2022,20:09,Take-Out,1,f,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,17.7,0,0.1,Credit Card,no,0
+118,Big Bite Burgers,1589,"Green, David",09-04-2022,,16.5,7/13/1987,544-47-7241,18-09-2023,15:53,Take-Out,4,mumm,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,77.25,0,0.15,Mobile Payment,no,0
+119,Big Bite Burgers,1905,"Young, Jackson",05-04-2021,08-04-2023,15.25,11/16/1993,,25-02-2022,16:45,Dinner,1,m,0,,,,FALSE,22.95,0.15,0,Cash,yes,10.3125
+120,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,10-08-2021,08:24,Breakfast,2,ff,1,,,,FALSE,16.33,0.2,0,Credit Card,no,0
+121,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,23-03-2023,19:43,Dinner,4,muuf,9,,,,FALSE,82.27,0.2,0,Cash,no,0
+122,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,12-02-2024,09:12,Breakfast,1,f,1,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,5.32,0.25,0.1,Credit Card,no,0
+123,The Burger Joint,2865,"Lewis, Emily",18-12-2019,,22.75,5/26/2000,689-32-5168,02-12-2020,16:53,Take-Out,1,m,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,17.82,0,0.1,Mobile Payment,no,0
+124,Burger Haven,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,18-06-2022,06:41,Breakfast,1,u,0,,,,FALSE,12.47,0.15,0,Credit Card,no,0
+125,Stacked & Sizzled,2599,"Carter, Lucas",22-01-2021,13-08-2023,16.5,8/25/1992,202-42-1725,26-02-2022,06:27,Breakfast,3,mff,0,,,,FALSE,21.15,0.18,0,Credit Card,no,0
+126,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,25-07-2023,18:41,Take-Out,1,n,1,,,,FALSE,19.21,0,0,Mobile Payment,no,0
+127,Patty Palace,2018,"Adams, Chloe",02-01-2018,09-02-2021,17.75,08-11-1972,248-68-7459,08-08-2019,18:39,Dinner,2,mf,20,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,40.72,0.15,0.1,Cash,no,0
+128,Patty Palace,2018,"Adams, Chloe",02-01-2018,09-02-2021,17.75,08-11-1972,248-68-7459,25-11-2018,14:07,Take-Out,6,ffumff,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,122.9,0,0.1,Cash,no,0
+129,Burger Haven,1916,"Hall, Lucas",22-04-2024,17-05-2024,10.25,10-08-2003,791-43-3722,26-04-2024,20:23,Dinner,3,fmm,0,,,,FALSE,54.35,0.15,0,Credit Card,no,0
+130,Burger Haven,2522,"Jackson, Oliver",05-08-2018,30-08-2018,10.25,03-09-1973,820-52-8087,11-08-2018,14:02,Lunch,6,mmmufm,0,,,,FALSE,79.95,0.25,0,Mobile Payment,no,0
+131,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,14-08-2024,15:33,Lunch,5,unfuf,0,,,,FALSE,59.47,0.3,0,Credit Card,no,0
+132,Patty Palace,1236,"Baker, Samuel",10-04-2024,08-08-2024,10.25,10/22/1972,902-11-4766,05-07-2024,23:12,Take-Out,1,m,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,23.67,0,0.15,Mobile Payment,no,0
+133,Burger Haven,2114,"King, Noah",02-11-2020,,20.25,05-07-1984,237-74-6327,03-05-2024,13:12,Lunch,1,f,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,14.07,0.18,0.15,Cash,no,0
+134,Grill & Thrill,3311,"Hernandez, Charlotte",03-10-2022,,17.35,01-01-1996,827-14-5685,06-06-2023,11:11,Lunch,1,m,9,,,,FALSE,16.09,0.18,0,Mobile Payment,no,0
+135,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,20-07-2020,,Take-Out,5,uffnu,0,,,,FALSE,76.83,0,0,Mobile Payment,no,0
+136,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,22-10-2021,05:39,Breakfast,4,mmnf,0,,,,FALSE,50.49,0.15,0,Credit Card,no,0
+137,The Burger Joint,2415,"Clark, Sophia",28-06-2019,11-12-2023,21.5,10-01-1966,449-33-2648,21-01-2021,13:09,Take-Out,2,mf,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,36.64,0,0.1,Credit Card,no,0
+138,Stacked & Sizzled,2835,"Perez, Jacob",15-11-2019,20-10-2023,19,12/28/1961,149-52-9500,06-11-2021,15:45,Take-Out,1,f,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,19.26,0,0.1,Credit Card,no,0
+139,Burger Haven,3311,"Hernandez, Charlotte",03-10-2022,,15.25,01-01-1996,827-14-5685,23-04-2023,11:03,Lunch,2,mm,9,,,,FALSE,31.5,0.15,0,Credit Card,no,0
+140,Big Bite Burgers,2109,"White, Amelia K.",21-08-2023,20-12-2023,10.25,02-02-1965,873-90-9629,17-11-2023,06:47,Breakfast,1,m,0,,,,FALSE,7.63,0.2,0,Mobile Payment,no,0
+141,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,12-05-2020,17:03,Dinner,1,m,0,,,,FALSE,22.34,0.15,0,Cash,yes,10.3125
+142,Big Bite Burgers,1658,"Smith, Emily",14-01-2020,,21.5,5/27/2004,881-56-2018,25-03-2022,14:31,Lunch,6,mmmfmm,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,92.53,0.22,0.1,Credit Card,no,0
+143,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,19-01-2021,12:35,Lunch,4,mufu,13,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,45.59,0.15,0.1,Mobile Payment,no,0
+144,Stacked & Sizzled,2221,"Wilson, James",17-02-2023,08-04-2023,10.25,12/22/1977,,05-03-2023,05:55,Take-Out,4,mufu,0,,,,FALSE,74.79,0,0,Mobile Payment,no,0
+145,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,15-10-2023,19:50,Dinner,3,ffm,6,,,,FALSE,61.1,0.2,0,Cash,yes,30.9375
+146,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,18-11-2024,11:41,Lunch,2,mf,8,,,,FALSE,18.06,0.22,0,Mobile Payment,no,0
+147,The Burger Joint,3333,"Lewis, Ethan",03-09-2018,09-01-2019,10.25,06-02-2007,,29-12-2018,11:09,Breakfast,1,f,1,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,6.79,0.15,0.1,Cash,no,0
+148,Burger Haven,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,23-07-2022,22:57,Take-Out,1,f,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,18.43,0,0.1,Credit Card,no,0
+149,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,22-02-2019,18:36,Take-Out,1,m,1,,,,FALSE,17.59,0,0,Mobile Payment,no,0
+150,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,28-01-2022,20:39,Take-Out,5,mfmff,0,,,,FALSE,84.41,0,0,Credit Card,no,0
+151,Stacked & Sizzled,2835,"Perez, Jacob",15-11-2019,20-10-2023,19,12/28/1961,149-52-9500,19-04-2022,10:33,Take-Out,1,m,0,,,,FALSE,17.06,0,0,Credit Card,no,0
+152,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,18-12-2022,05:44,Take-Out,2,mf,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,46.17,0,0.1,Cash,no,0
+153,Bite & Bun,1328,"Lopez, Isabella",26-02-2024,21-03-2024,10.25,2/24/1979,320-44-7104,14-03-2024,07:53,Breakfast,2,uf,1,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,17.19,0.15,0.1,Mobile Payment,no,0
+154,Bite & Bun,1585,"Young, Jackson",24-12-2023,06-06-2024,10.25,09-02-1973,302-59-9325,18-01-2024,14:13,Lunch,2,fm,0,,,,FALSE,20.93,0.15,0,Cash,no,0
+155,Big Bite Burgers,1589,"Green, David",09-04-2022,,16.5,7/13/1987,544-47-7241,24-04-2023,16:43,Dinner,2,fu,0,,,,FALSE,37.38,0.15,0,Credit Card,yes,20.625
+156,Patty Palace,1961,"Clark, Abigail",10-09-2021,19-09-2023,15.25,1/23/2002,951-69-4963,02-09-2022,20:24,Take-Out,5,muffm,0,,,,FALSE,92.31,0,0,Credit Card,no,0
+157,Grill & Thrill,3048,"Nelson, Isabella",16-05-2019,,24,,605-84-2363,31-12-2019,13:42,Lunch,5,ummuf,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,64.3,0.15,0.1,Credit Card,no,0
+158,Big Bite Burgers,3278,"Moore, William",19-06-2018,,26.5,8/22/1967,894-17-6979,06-06-2022,09:33,Take-Out,1,f,1,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,22.26,0,0.1,Credit Card,no,0
+159,Grill & Thrill,2980,"Wright, Matthew",13-05-2024,,11.5,3/28/2002,458-88-2635,03-08-2024,12:52,Lunch,2,mu,3,,,,FALSE,20.15,0.2,0,Mobile Payment,no,0
+160,Grill & Thrill,3311,"Hernandez, Charlotte",03-10-2022,,17.35,01-01-1996,827-14-5685,25-12-2023,12:31,Lunch,2,ff,8,,,,FALSE,47.45,0.22,0,Cash,no,0
+161,Patty Palace,1576,"Davis, Christopher",22-05-2023,,11.7,11-03-1982,196-94-5407,10-02-2024,18:11,Dinner,2,uf,11,,,,FALSE,43.74,0.3,0,Mobile Payment,yes,20.625
+162,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,26-04-2021,11:46,Breakfast,6,uffmuf,1,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,44.24,0.18,0.1,Cash,no,0
+163,Burger Haven,1576,"Davis, Christopher",22-05-2023,30-10-2023,10.25,11-03-1982,196-94-5407,21-09-2023,20:12,Dinner,3,mmm,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,61.82,0.25,0.15,Mobile Payment,yes,30.9375
+164,The Burger Joint,3333,"Lewis, Ethan",03-09-2018,09-01-2019,10.25,06-02-2007,,07-01-2019,08:18,Breakfast,1,m,1,,,,FALSE,5.87,0.2,0,Cash,no,0
+165,Burger Haven,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,05-07-2022,09:32,Breakfast,5,fmuff,1,,,,FALSE,46.12,0.15,0,Cash,no,0
+166,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,15-02-2024,20:09,Dinner,4,ufmm,0,,,,FALSE,94.32,0.15,0,Mobile Payment,no,0
+167,Patty Palace,1961,"Clark, Abigail",10-09-2021,19-09-2023,15.25,1/23/2002,951-69-4963,11-04-2022,19:20,Take-Out,3,mff,1,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,61.21,0,0.15,Mobile Payment,no,0
+168,Big Bite Burgers,1881,"Gonzalez, Mia",07-12-2018,04-03-2022,17.75,10-10-1974,666-52-2878,20-05-2021,11:09,Breakfast,2,mf,1,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,13.18,0.18,0.1,Mobile Payment,no,0
+169,Stacked & Sizzled,2599,"Carter, Lucas",22-01-2021,13-08-2023,16.5,8/25/1992,202-42-1725,17-06-2022,07:41,Take-Out,5,mmmnf,1,,,,FALSE,109.01,0,0,Cash,no,0
+170,Stacked & Sizzled,2912,"Johnson, Michael",27-01-2018,,26.5,01-11-1997,518-90-3806,09-03-2023,09:31,Breakfast,2,ff,1,,,,FALSE,21.65,0.2,0,Mobile Payment,no,0
+171,Grill & Thrill,2193,"King, Lily",12-03-2021,31-12-2022,14,11/21/1994,581-14-8052,08-07-2022,11:30,Breakfast,1,u,1,,,,FALSE,6.8,0.22,0,Credit Card,no,0
+172,Grill & Thrill,1452,"Allen, Amelia",13-09-2022,28-12-2022,10.25,9/16/1992,908-15-8489,07-12-2022,19:13,Dinner,2,ff,8,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,45.59,0.25,0.1,Credit Card,yes,20.625
+173,The Burger Joint,3154,"Taylor, Ava",14-05-2021,,19,12/21/1964,,13-02-2023,11:44,Lunch,5,ffmfm,-1,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,55.25,0.18,0.15,Mobile Payment,no,0
+174,Grill & Thrill,1373,"Roberts, Scarlett",14-03-2023,18-01-2024,11.5,8/22/2003,498-69-1346,10-09-2023,13:49,Take-Out,1,m,0,,,,FALSE,15.18,0,0,Credit Card,no,0
+175,The Burger Joint,2405,"Baker, Benjamin",04-07-2018,,26.5,07-02-1984,917-69-3373,12-04-2023,08:09,Take-Out,1,m,1,,,,FALSE,18.16,0,0,Credit Card,no,0
+176,Stacked & Sizzled,2221,"Wilson, James",17-02-2023,08-04-2023,10.25,12/22/1977,,04-03-2023,05:59,Breakfast,5,mmnfm,0,,,,FALSE,37.67,0.18,0,Mobile Payment,no,0
+177,Patty Palace,1236,"Baker, Samuel",10-04-2024,08-08-2024,10.25,10/22/1972,902-11-4766,01-08-2024,20:33,Dinner,1,m,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,21.34,0.2,0.15,Mobile Payment,no,0
+178,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,12-08-2021,14:50,Lunch,1,f,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,15.78,0.15,0.1,Credit Card,no,0
+179,Grill & Thrill,1373,"Roberts, Scarlett",14-03-2023,18-01-2024,11.5,8/22/2003,498-69-1346,11-11-2023,09:42,Breakfast,1,f,1,,,,FALSE,8.75,0.3,0,Credit Card,no,0
+180,Burger Haven,2522,"Jackson, Oliver",05-08-2018,30-08-2018,10.25,03-09-1973,820-52-8087,08-08-2018,12:59,Lunch,1,m,11,,,,FALSE,16.93,0.25,0,Mobile Payment,yes,10.3125
+181,The Burger Joint,2405,"Baker, Benjamin",04-07-2018,,26.5,07-02-1984,917-69-3373,23-02-2021,19:57,Dinner,1,f,9,,,,FALSE,23.7,0.15,0,Mobile Payment,yes,10.3125
+182,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,15-11-2022,14:32,Take-Out,2,um,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,44.51,0,0.1,Mobile Payment,no,0
+183,Grill & Thrill,1452,"Allen, Amelia",13-09-2022,28-12-2022,10.25,9/16/1992,908-15-8489,01-10-2022,07:42,Breakfast,3,mmf,1,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,19.82,0.15,0.1,Cash,no,0
+184,Burger Haven,3311,"Hernandez, Charlotte",03-10-2022,,15.25,01-01-1996,827-14-5685,04-02-2024,11:43,Lunch,3,ufm,11,,,,FALSE,32.47,0.25,0,Mobile Payment,no,0
+185,Stacked & Sizzled,1968,"Rodriguez, Mason",06-03-2020,,21.5,10/22/1994,236-64-8714,17-04-2023,13:54,Take-Out,2,fm,0,,,,FALSE,38.51,0,0,Mobile Payment,no,0
+186,Bite & Bun,1921,"Walker, Grace",07-03-2020,,21.5,01-05-1996,672-38-8835,12-02-2024,06:19,Breakfast,6,munmuf,0,,,,FALSE,61.16,0.2,0,Mobile Payment,no,0
+187,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,15-10-2024,17:10,Take-Out,1,m,0,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,15.15,0,0.1,Cash,no,0
+188,Flame Shack,,N/A,0000-00-00,9999-99-99,0,,,23-01-2023,15:33,Lunch,1,f,0,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,16.49,0.15,0.15,Mobile Payment,yes,10.3125
+189,Big Bite Burgers,1939,"Scott, Olivia",11-07-2019,08-09-2022,17.75,02-01-1983,287-41-7975,02-12-2021,,Lunch,2,fm,0,,,,FALSE,8.15,0.18,0,Credit Card,no,0
+190,Burger Haven,2770,"Thomas, Benjamin",27-05-2022,11-08-2022,10.25,4/17/1985,192-19-7729,26-06-2022,07:24,Breakfast,4,mmmf,1,,,,FALSE,29.2,0.15,0,Cash,no,0
+191,The Burger Joint,2415,"Clark, Sophia",28-06-2019,11-12-2023,21.5,10-01-1966,449-33-2648,11-01-2022,09:22,Breakfast,2,fm,1,,,,FALSE,17.83,0.15,0,Cash,no,0
+192,Bite & Bun,1585,"Young, Jackson",24-12-2023,06-06-2024,10.25,09-02-1973,302-59-9325,24-12-2023,08:55,Breakfast,5,fmffn,1,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,52.84,0.2,0.1,Cash,no,0
+193,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,16-04-2023,19:49,Dinner,4,fmfm,21,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,87.66,0.15,0.15,Cash,no,0
+194,Grill & Thrill,2980,"Wright, Matthew",13-05-2024,,11.5,3/28/2002,458-88-2635,12-08-2024,09:39,Breakfast,1,f,1,,,,FALSE,6.13,0.18,0,Mobile Payment,no,0
+195,Patty Palace,2833,"Nelson, Harper",21-07-2018,22-09-2019,12.75,01-11-1970,361-26-2959,01-03-2019,13:46,Lunch,2,um,0,,,,FALSE,20.15,0.18,0,Mobile Payment,no,0
+196,The Burger Joint,2865,"Lewis, Emily",18-12-2019,,22.75,5/26/2000,689-32-5168,30-10-2022,05:22,Breakfast,6,unmmmm,0,,,,FALSE,54.03,0.18,0,Mobile Payment,no,0
+197,Patty Palace,1576,"Davis, Christopher",22-05-2023,,11.7,11-03-1982,196-94-5407,08-08-2023,09:09,Breakfast,2,fm,1,Emerson Willis,(762) 542-4542,diam.lorem@web.org,TRUE,11,0.25,0.1,Cash,no,0
+198,The Burger Joint,2865,"Lewis, Emily",18-12-2019,,22.75,5/26/2000,689-32-5168,16-03-2024,11:22,Lunch,1,f,7,Daquan Gallagher,(858) 462-2362,mollis@hotmail.com,TRUE,4.2,0.3,0.1,Credit Card,yes,10.3125
+199,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,27-05-2021,11:57,Breakfast,1,f,1,,,,FALSE,7.64,0.15,0,Mobile Payment,no,0
+200,Bun Fi,,N/A,0000-00-00,9999-99-99,0,,,25-09-2021,16:37,Dinner,1,m,0,,,,FALSE,22.84,0.15,0,Credit Card,yes,10.3125

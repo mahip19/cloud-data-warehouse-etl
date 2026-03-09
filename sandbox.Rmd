@@ -1,0 +1,61 @@
+---
+title: "Sandbox R Notebook"
+output: html_notebook
+---
+
+This is a sandbox notebook only for development and play-around purposes.
+
+```{r demo, eval=TRUE, warning=FALSE}
+if (!requireNamespace("RMySQL", quietly = TRUE)) {
+  install.packages("RMySQL")
+}
+if (!requireNamespace("DBI", quietly = TRUE)) {
+  install.packages("DBI")
+}
+if (!requireNamespace("tinytex", quietly = TRUE)) {
+  install.packages("tinytex")
+}
+if (!requireNamespace("rmarkdown", quietly = TRUE)) {
+  install.packages("rmarkdown")
+}
+library("tinytex")
+library("rmarkdown")
+library(DBI)
+library(RMySQL)
+```
+```{r connecttomysql, eval=TRUE, warning=FALSE}
+install.packages("tinytex")
+install.packages("rmarkdown")
+host <- "mysql-cs5200-particum-1.d.aivencloud.com"
+username <- "avnadmin"
+password <- "REDACTED"
+db_name <- "defaultdb"
+port <- 12356
+conn <- dbConnect(RMySQL::MySQL(), dbname = db_name, host = host, user = username, password = password, port = 12356) 
+```
+```{sql trials, connection=conn}
+drop table if exists courses
+```
+
+```{sql trials12, connection=conn}
+create table if not exists courses (
+  cid INTEGER NOT NULL PRIMARY KEY,
+  title varchar(32) NOT NULL,
+  credits INTEGER NOT NULL
+)
+```
+
+```{sql trial11, connection=conn}
+insert into courses (cid,title,credits) values 
+  (1100,'CS and Application', 4),
+  (2000,'Princ Info Sci', 4),
+  (5200,'DBMS', 4),
+  (5030,'Intro ML', 3)
+```
+
+
+
+  
+
+
+

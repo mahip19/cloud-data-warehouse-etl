@@ -1,0 +1,199 @@
+---
+title: 'Part  B: Design Normalized Database'
+author: "Parekh, Mahip"
+date: "March 2nd, 2025"
+output:
+  pdf_document: default
+  html_document:
+    df_print: paged
+course: CS5200
+semester: '1'
+---
+```{r installPackages, echo=FALSE, warning=FALSE}
+
+if (!requireNamespace("tinytex", quietly = TRUE)) {
+  tinytex::install_tinytex(force = TRUE)
+}
+
+library("rmarkdown")
+library("tinytex")
+```
+
+This is an ![ER Diagram]("Restaurant Visits ER Diagram.png") which represents all the relations after normalizing the schema.
+
+
+### Functional Dependencies
+
+##### 1. VisitID
+VisitID uniquely identifies each restaurant visit.
+$$
+VisitID \rightarrow Restaurant, ServerEmpID, ServerName, \newline
+StartDateHired, EndDateHired, HourlyRate, ServerBirthDate, ServerTIN, \newline
+VisitDate, VisitTime, MealType, PartySize, Genders, WaitTime, \newline
+CustomerName, CustomerPhone, CustomerEmail, LoyaltyMember, \newline
+FoodBill, TipAmount, DiscountApplied, PaymentMethod, orderedAlcohol, AlcoholBill
+$$
+
+
+##### 2. ServerEmplID
+In this case, we can even consider ServerTIN as it represents the unique SSN for 
+each server. But for some cases, ServerTIN is NULL, so we consider ServerEmplID.
+$$
+ServerEmplID \rightarrow Restaurant, ServerName, StartDateHired, EndDateHired, \newline 
+HourlyRate, ServerBirthDate, ServerTIN.
+$$
+
+
+##### 3. CustomerPhone
+Every Customer will have a unique phone number. Also, a customer's data is recorded
+only if the customer is a loyalty member.
+$$
+CustomerPhone \rightarrow CustomerEmail, CustomerName, LoyaltyMember
+$$
+
+
+##### 4. Party Size
+The string in *Gender* column is the length of size of party. 
+$$
+PartySize \rightarrow length(Gender)
+$$
+
+
+
+### Decomposing and normalizing relations
+
+##### 1. Restaurants
+Lookup table for Restaurants.
+Primary Key : *RestaurantID*
+
+Attributes:
+RestaurantID (pk), ResturantName 
+
+Function dependeny:
+$$
+RestaurantID \rightarrow RestaurantName
+$$
+
+##### 2. Servers
+Primary Key: *ServerEmplID*
+
+Attributes:
+ServerEmplID (pk), 
+ServerName, 
+StartDateHired, 
+EndDateHired, 
+HourlyRate, 
+ServerBirthDate, 
+ServerTIN, 
+Restaurant 
+
+Functional Dependency:
+$$
+ServerEmplID \rightarrow Restaurant, ServerName, StartDateHired, EndDateHired, \newline 
+HourlyRate, ServerBirthDate, ServerTIN.
+$$
+
+
+##### 3. LoyaltyCustomer
+*LoyaltyMember = True* for all the records in this table.
+
+Primary Key : *CustomerPhone*
+
+Attributes:
+CustomerPhone (pk), CustomerName, CustomerEmail.
+
+Function dependeny:
+$$
+CustomerPhone \rightarrow CustomerEmail, CustomerName, LoyaltyMember
+$$
+
+
+##### 4. PartyMembers
+Normalizes the Genders column by storing each party member's gender individually. The PartySize in the Visits table determines the number of rows in this table for a given VisitID
+
+Primary key : *VisitID, MemberNumber*
+
+Attributes : VisitID (pk, fk), MemberNumber (pk), Gender
+
+Functional dependency : 
+$$
+(VisitID, MemberNumber) \rightarrow Gender
+$$
+
+
+##### 5. Meals
+Lookup table for different types of meals.
+Primary Key : *MealID*
+
+Attributes:
+MealID (pk), Type (Lunch, Dinner, Breakfast, Take-out)
+
+Function dependeny:
+$$
+MealID \rightarrow Type
+$$
+
+
+##### 6. Payments
+Lookup table for different types of payment modes.
+Primary Key : *PaymentID*
+
+Attributes:
+PaymentID (pk), Type (Mobile payment, Cash, Credit card)
+
+Function dependeny:
+$$
+PaymentID \rightarrow Type
+$$
+
+
+##### 7. Visit
+The table which holds every information about a restaurant visit by a customer.
+
+Primary Key : *VisitID*
+
+Attributes : VisitID (pk), 
+RestaurantName (fk to Restaurant), 
+ServerEmpID (fk to Server), 
+VisitDate, 
+VisitTime, 
+MealID, 
+PartySize, 
+Genders, 
+WaitTime, 
+CustomerPhone, 
+LoyaltyMember, 
+FoodBill, 
+TipAmount, 
+DiscountApplied, 
+PaymentID, 
+OrderedAlcohol, 
+AlcoholBill 
+
+Functional Dependency:
+$$
+VisitID \rightarrow RestaurantName, ServerEmpID, VisitDate, VisitTime, MealID,  \newline
+PartySize, Genders, WaitTime, CustomerPhone, LoyaltyMember, FoodBill, TipAmount,  \newline
+DiscountApplied, PaymentID, OrderedAlcohol, AlcoholBill 
+$$
+
+
+##### 8. ServerRestaurants
+After observing the data, there are servers who serves at more than one restaurant. This means a restaurant can have one or more servers and
+a server can serve one or more restaurants. This makes it a *MANY-MANY* relationship.
+To resolve this, I made a junction table - ServerRestaurants
+
+Primary Key : *ServerEmpID, RestaurantID*
+
+Attributes:
+ServerEmpID (pk, fk to Servers table), RestaurantID (pk, fk to Restaurants table)
+
+Function dependeny:
+$$
+(ServerEmpID, RestaurantID) \rightarrow (ServerEmpID, RestaurantID)
+$$
+
+
+
+
+
